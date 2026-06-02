@@ -52,7 +52,7 @@ OSHOOT is a Python-based OSINT (Open Source Intelligence) reconnaissance framewo
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/oshoot.git
+git clone https://github.com/Gal-F-Sec/OSHOOT.git
 cd oshoot
 pip install -r requirements.txt
 ```
