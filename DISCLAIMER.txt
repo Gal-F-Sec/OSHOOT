@@ -1,0 +1,28 @@
+================================================================
+                    LEGAL DISCLAIMER
+================================================================
+
+OSHOOT is intended for EDUCATIONAL PURPOSES and AUTHORIZED 
+SECURITY RESEARCH only.
+
+By using this tool, you agree that:
+
+1. You will ONLY use this tool against targets for which you 
+   have EXPLICIT WRITTEN PERMISSION.
+
+2. You will NOT use this tool to collect, store, or distribute 
+   personal data in violation of applicable privacy laws 
+   (GDPR, CCPA, Israeli Privacy Protection Law, etc.).
+
+3. Unauthorized use of this tool against any individual, 
+   organization, or system is ILLEGAL and may result in 
+   criminal prosecution.
+
+4. The author(s) of OSHOOT assume NO RESPONSIBILITY for 
+   misuse, damage, or legal consequences arising from 
+   the use of this tool.
+
+5. This tool is provided "AS IS" without warranty of any kind.
+
+Use responsibly. Stay legal. Stay ethical.
+================================================================
