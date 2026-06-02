@@ -143,12 +143,12 @@ Contributions welcome — open a PR or issue.
 
 ### Main Menu
 
-![Main Menu](screenshots/main_menu.png)
+![Main Menu](Screenshots/Main_menu.png)
 
 ### Email Investigation
 
-![Email Investigation](screenshots/email_investigation.png)
+![Email Investigation](Screenshots/email_investigation.png)
 
 ### Report Generation
 
-![Report Generation](screenshots/report_generation.png)
+![Report Generation](Screenshots/report_generation.png)
