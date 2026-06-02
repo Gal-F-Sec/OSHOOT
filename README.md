@@ -139,3 +139,16 @@ See `requirements.txt` — Python 3.8+
 Built for the security research community.  
 Contributions welcome — open a PR or issue.
 
+## Screenshots
+
+### Main Menu
+
+![Main Menu](screenshots/main_menu.png)
+
+### Email Investigation
+
+![Email Investigation](screenshots/email_investigation.png)
+
+### Report Generation
+
+![Report Generation](screenshots/report_generation.png)
